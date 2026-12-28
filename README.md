@@ -20,7 +20,7 @@
     <td width="50%" valign="top">
       <h3>🗣️ <a href="https://github.com/JonaszWD/simple-language-learning">AI Spanish partner</a></h3>
       Speaking-practice app with a self-hosted Mistral model, ElevenLabs text-to-speech and LiteLLM cost tracking, deployed on AWS (EC2, S3). Validated with 10+ test users. A phone-native lite version is still live.
-      <br /><br /><a href="https://jonaszwd.github.io/SimpleLanguageLearning/">Lite version →</a> · <a href="https://github.com/JonaszWD/language-web-app">Web app →</a>
+      <br /><br /><a href="https://jonaszwd.github.io/simple-language-learning/">Lite version →</a> · <a href="https://github.com/JonaszWD/language-web-app">Web app →</a>
     </td>
   </tr>
   <tr>
