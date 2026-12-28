@@ -43,13 +43,6 @@
       HNSW index in C++17 with Python bindings. Reaches <b>0.996 recall@10</b> at about 57,000 queries/s on 10,000 vectors, against about 8,800 for brute force.
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💣 <a href="https://github.com/JonaszWD/hot-potato">Hot Potato</a></h3>
-      Real-time multiplayer game in C that a whole class can play over the network, with a multithreaded server and a projector display. University project in a team of 4.
-    </td>
-    <td width="50%" valign="top"></td>
-  </tr>
 </table>
 
 ## Experience
