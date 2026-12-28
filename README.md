@@ -25,8 +25,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ Iberdrola Datathon</h3>
-      Smart Electric Mobility Challenge (March 2026). Team of 6 designing an optimised interurban EV charging network. I handled data collection and cleaning with Python, pandas and Spanish government APIs, plus congestion analysis.
+      <h3>⚙️ <a href="https://github.com/JonaszWD/inference-engine">tinyinfer</a></h3>
+      Transformer inference engine in C++20 that runs a 15M-parameter Llama-style model with its own tokenizer, attention and KV cache. SIMD, multithreading and 8-bit quantisation raise speed from 115 to about <b>3,000 tokens/s</b> on an M1 Pro.
     </td>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/JonaszWD/personal-RAG">personal-RAG</a></h3>
@@ -37,6 +37,16 @@
     <td width="50%" valign="top">
       <h3>👕 <a href="https://github.com/JonaszWD/outfit-generator">outfit-generator</a></h3>
       Builds outfit combinations from a personal wardrobe, removing the daily decision of what to wear.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔎 <a href="https://github.com/JonaszWD/vector-search-engine">Vector search engine</a></h3>
+      HNSW index in C++17 with Python bindings. Reaches <b>0.996 recall@10</b> at about 57,000 queries/s on 10,000 vectors, against about 8,800 for brute force.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💣 <a href="https://github.com/JonaszWD/hot-potato">Hot Potato</a></h3>
+      Real-time multiplayer game in C that a whole class can play over the network, with a multithreaded server and a projector display. University project in a team of 4.
     </td>
     <td width="50%" valign="top"></td>
   </tr>
